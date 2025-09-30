@@ -1,0 +1,9 @@
+# Foundry build artifacts
+out/
+cache/
+
+# Node modules (if using npm)
+node_modules/
+
+# Environment files
+.env
